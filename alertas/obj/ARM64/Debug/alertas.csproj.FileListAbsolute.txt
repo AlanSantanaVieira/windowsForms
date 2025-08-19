@@ -1,0 +1,10 @@
+C:\Users\alan.svieira7\source\repos\alertas\bin\ARM64\Debug\alertas.exe.config
+C:\Users\alan.svieira7\source\repos\alertas\bin\ARM64\Debug\alertas.exe
+C:\Users\alan.svieira7\source\repos\alertas\bin\ARM64\Debug\alertas.pdb
+C:\Users\alan.svieira7\source\repos\alertas\obj\ARM64\Debug\alertas.csproj.AssemblyReference.cache
+C:\Users\alan.svieira7\source\repos\alertas\obj\ARM64\Debug\alertas.Alertas.resources
+C:\Users\alan.svieira7\source\repos\alertas\obj\ARM64\Debug\alertas.Properties.Resources.resources
+C:\Users\alan.svieira7\source\repos\alertas\obj\ARM64\Debug\alertas.csproj.GenerateResource.cache
+C:\Users\alan.svieira7\source\repos\alertas\obj\ARM64\Debug\alertas.csproj.CoreCompileInputs.cache
+C:\Users\alan.svieira7\source\repos\alertas\obj\ARM64\Debug\alertas.exe
+C:\Users\alan.svieira7\source\repos\alertas\obj\ARM64\Debug\alertas.pdb

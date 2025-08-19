@@ -1,0 +1,31 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "alertas", "alertas.csproj", "{D70EDD73-0508-4C11-888D-938F39ABE33C}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Debug|ARM64 = Debug|ARM64
+		Release|Any CPU = Release|Any CPU
+		Release|ARM64 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Debug|ARM64.ActiveCfg = Debug|ARM64
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Debug|ARM64.Build.0 = Debug|ARM64
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Release|ARM64.ActiveCfg = Release|ARM64
+		{D70EDD73-0508-4C11-888D-938F39ABE33C}.Release|ARM64.Build.0 = Release|ARM64
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {AEBAAA2D-CE20-423B-8772-C20D1AEA7D82}
+	EndGlobalSection
+EndGlobal
