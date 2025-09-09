@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.11.35327.3
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Menu e Side Bar", "Menu e Side Bar.csproj", "{440A3DE3-6FE4-45C2-9B62-FD99B2EA7122}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{440A3DE3-6FE4-45C2-9B62-FD99B2EA7122}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{440A3DE3-6FE4-45C2-9B62-FD99B2EA7122}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{440A3DE3-6FE4-45C2-9B62-FD99B2EA7122}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{440A3DE3-6FE4-45C2-9B62-FD99B2EA7122}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {207234F9-4341-4195-B640-1EA130CEAD32}
+	EndGlobalSection
+EndGlobal

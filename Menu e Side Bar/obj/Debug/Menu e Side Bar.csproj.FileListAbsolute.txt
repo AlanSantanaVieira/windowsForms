@@ -1,0 +1,10 @@
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\bin\Debug\Menu e Side Bar.exe.config
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\bin\Debug\Menu e Side Bar.exe
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\bin\Debug\Menu e Side Bar.pdb
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\obj\Debug\Menu e Side Bar.csproj.AssemblyReference.cache
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\obj\Debug\Menu_e_Side_Bar.Menu.resources
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\obj\Debug\Menu_e_Side_Bar.Properties.Resources.resources
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\obj\Debug\Menu e Side Bar.csproj.GenerateResource.cache
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\obj\Debug\Menu e Side Bar.csproj.CoreCompileInputs.cache
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\obj\Debug\Menu e Side Bar.exe
+C:\Users\alan.svieira7\source\repos\Menu e Side Bar\obj\Debug\Menu e Side Bar.pdb
